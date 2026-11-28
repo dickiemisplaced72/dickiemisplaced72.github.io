@@ -1,171 +1,205 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pooja Kesavan · Portfolio</title>
-<meta name="description" content="Pooja Kesavan, UI/UX designer and web developer studying Information Technology at Singapore Polytechnic.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MiAuto - Wireless ICCOA CarLink Receiver for Xiaomi CarWith, OPPO Car+ and vivo Jovi InCar</title>
+<meta name="description" content="MiAuto is a car-side ICCOA CarLink receiver that puts your Xiaomi CarWith, OPPO Car+ or vivo Jovi InCar phone screen on your car display wirelessly. No adapter box, no root required. Download the latest release from GitHub.">
+<meta name="keywords" content="MiAuto, ICCOA CarLink, CarWith, OPPO Car+, vivo Jovi InCar, wireless screen mirroring, car head unit, Android head unit, carlink receiver, no root, no adapter box">
+<meta name="author" content="MiAuto">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#6a3df5">
+<link rel="canonical" href="https://github.com/dickiemisplaced72/MiAuto">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MiAuto - Wireless CarLink Receiver for Your Car Screen">
+<meta property="og:description" content="Connect your Xiaomi, OPPO or vivo phone to your car display wirelessly with ICCOA CarLink. No adapter box, no root. Download from GitHub Releases.">
+<meta property="og:url" content="https://github.com/dickiemisplaced72/MiAuto">
+<meta property="og:site_name" content="MiAuto">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MiAuto - Wireless CarLink Receiver for Your Car Screen">
+<meta name="twitter:description" content="Put your Xiaomi CarWith, OPPO Car+ or vivo Jovi InCar screen on your car display wirelessly. No adapter box, no root.">
+<style>
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: #f5f6fa;
+    color: #1f2430;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+  }
+  h1, h2, h3 { line-height: 1.3; color: #141824; }
+  a { color: #4b2fd1; }
+  .btn {
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 14px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  code {
+    background: #eceef6;
+    padding: 2px 6px;
+    border-radius: 6px;
+    font-size: 0.92em;
+  }
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    h1 { font-size: 1.7rem !important; }
+    h2 { font-size: 1.3rem !important; }
+    .wrap { padding: 0 16px !important; }
+  }
+</style>
 </head>
 <body>
 
-<div class="bar" id="bar"></div>
-<div class="cur" id="cur"></div><div class="dot" id="dot"></div>
+<div class="wrap" style="max-width: 860px; margin: 0 auto; padding: 0 24px 60px 24px;">
 
-<nav aria-label="Main"><div class="pill" id="pill">
- <a class="logo" href="#ride"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22 C12 14 12 10 12 6" stroke="#3a5a40" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M12 11 C6 11 4 6 5 3 C9 3 12 6 12 11Z" fill="#588157"/><path d="M12 14 C18 14 20 9 19 6 C15 6 12 9 12 14Z" fill="#a3b18a"/></svg><span>Pooja</span></a>
- <ul>
-  <li><a href="#about">About</a></li>
-  <li><a href="#work">Design</a></li>
-  <li><a href="#code">Code</a></li>
-  <li><a href="#toolbox">Toolbox</a></li>
-  <li><a href="#journey">Journey</a></li>
-  <li><a href="#contact">Contact</a></li>
- </ul>
- <span class="blob" id="blob"></span>
-</div></nav>
+  <header style="padding: 48px 0 8px 0;">
+    <h1 style="font-size: 2.4rem; margin: 0 0 18px 0;">📱 MiAuto - Your Phone on Your Car Screen</h1>
+    <p style="font-size: 1.15rem; color: #3d4457; margin: 0 0 14px 0;">
+      MiAuto turns your car's display into a wireless receiver for ICCOA CarLink. That means the screen from your Xiaomi CarWith, OPPO Car+ or vivo Jovi InCar phone shows up on your car head unit over the air — no adapter box to buy, no cable to plug in, and no root on your phone.
+    </p>
+    <p style="font-size: 1.05rem; color: #3d4457; margin: 0 0 28px 0;">
+      If you already own a compatible phone and a compatible car screen, MiAuto is the missing piece that makes the two talk to each other without any extra hardware in between.
+    </p>
 
-
-<section class="zip" id="ride" aria-label="Portfolio">
- <div class="sky" aria-hidden="true"><span class="cloud" style="left:8%;top:30%;width:120px"></span><span class="cloud" style="left:62%;top:12%;width:160px"></span><span class="cloud" style="left:84%;top:64%;width:110px"></span><span class="cloud" style="left:26%;top:74%;width:90px;opacity:.5"></span></div>
- <svg class="cable" id="cable" aria-hidden="true"><path id="rope0" class="rope0"/><path id="rope1" class="rope1"/><path id="rope2" class="rope2"/></svg>
- <div class="word" id="word" aria-label="Portfolio" role="img"><span class="lt">P</span><span class="lt">O</span><span class="lt">R</span><span class="lt">T</span><span class="lt">F</span><span class="lt">O</span><span class="lt">L</span><span class="lt">I</span><span class="lt">O</span></div>
- <div class="rider" id="rider" role="button" tabindex="0" aria-label="Ride the zipline"><span class="strap"></span><span class="pulley"></span><img src="images/zipline.webp" alt="Pooja ziplining through a forest, arm stretched out"></div>
- <p class="cap">Pooja Kesavan</p>
- <a class="cap2" href="#top">scroll to ride <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
-</section>
-
-<header class="hero" id="top">
- <canvas id="leafcv" aria-hidden="true"></canvas>
- <div class="wrap hero-grid">
-  <div class="hero-copy">
-   <span class="status"><i></i>Open to internships</span>
-   <h1><span class="w">Hi, I'm</span> <span class="w"><em>Pooja.</em></span></h1>
-   <p class="role">A <span class="rot" id="rot">UI/UX designer</span> in the making.</p>
-   <p class="lead">I'm a Year 2 Diploma in Information Technology student at Singapore Polytechnic, specialising in UI/UX. I love combining creativity, structure and problem solving to build digital experiences that are meaningful and easy to use.</p>
-   <div class="cta">
-    <a class="btn mag" href="#work">See my work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    <a class="btn line mag" href="#contact">Say hello</a>
-   </div>
-  </div>
-  <div class="frame" id="frame">
-   <div class="arch" id="arch">
-    <!-- PORTRAIT: set portrait in js/models/profileModel.js -->
-    <div class="ph" id="portrait">Your portrait</div>
-   </div>
-   <svg class="vine" id="vine" viewBox="0 0 540 570" aria-hidden="true">
-    <path class="stem" id="stem" d="M60 560 C40 470 90 420 70 340 C50 260 20 210 70 140 C110 85 170 40 250 22 C330 6 400 30 450 80 C500 130 520 190 500 260"/>
-   </svg>
-   <div class="note">hello there!</div>
-  </div>
- </div>
- <a class="scrollhint" href="#about"><span></span>scroll</a>
-</header>
-
-<div class="marq" aria-label="Skills"><div class="track" id="track"></div></div>
-
-
-<section class="band" id="about"><div class="wrap about">
- <div>
-  <div class="sec-head" style="margin-bottom:24px"><div><h2>A little about me</h2></div></div>
-  <p class="big">I'm happiest where <b>design meets code</b>: understanding what people need, sketching and prototyping the experience, then building it for real.</p>
-  <p>Alongside my IT studies I'm exploring business technology, digital marketing and data analytics, and I've taken electives in Accounting and Digital Marketing. Outside class, I lead the Publicity team at SEED, the School of Computing's interest group, and work part time as a Ranger Buddy at Mandai Wildlife Group.</p>
-  <ul class="facts">
-   <li><b>Studying</b><span>Diploma in Information Technology, Singapore Polytechnic (2025 to 2028)</span></li>
-   <li><b>Specialising</b><span>UI/UX Design</span></li>
-   <li><b>Based in</b><span>Singapore</span></li>
-   <li><b>Languages</b><span>English &amp; Tamil</span></li>
-   <li><b>Looking for</b><span>Internships in UI/UX design and web development</span></li>
-  </ul>
- </div>
- <div class="loves">
-  <h3>Things I love <span class="hand" style="color:var(--peach);font-size:22px">(tap a card)</span></h3>
-  <div class="flips" id="flips"></div>
- </div>
-</div></section>
-
-<section class="band projects" id="work"><div class="wrap">
- <div class="sec-head"><div><h2>Design work</h2><p>My Adobe Photoshop projects, drawn up on the whiteboard. Click next to wipe the board clean and draw the next one.</p></div></div>
- <div class="wb" id="wb" aria-roledescription="whiteboard">
-  <div class="wbframe">
-   <div class="board" id="board">
-    <div class="smudge" id="smudge" aria-hidden="true"></div>
-    <div class="wbc" id="wbc" aria-live="polite"></div>
-    <svg class="doodle" id="doodle" aria-hidden="true"></svg>
-    <div class="eraser" id="eraser" aria-hidden="true"><span></span></div>
-   </div>
-  </div>
-  <div class="tray">
-   <button class="mk" type="button" id="wbPrev" aria-label="Previous project"><i></i>Previous</button>
-   <div class="wbdots" id="wbDots" role="tablist" aria-label="Projects"></div>
-   <button class="mk next" type="button" id="wbNext" aria-label="Next project">Next<i></i></button>
-  </div>
- </div>
-</div></section>
-
-<section class="band code" id="code"><div class="wrap">
- <div class="sec-head"><div><h2>Development work</h2><p>Pick a file to open it. Each project types itself out, then runs in the terminal to show what I built.</p></div></div>
- <div class="ide" id="ide">
-  <div class="ide-top"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="ide-title">pooja@portfolio: ~/projects</span></div>
-  <div class="ide-body">
-   <aside class="ide-side"><p class="ide-label">Explorer</p><div class="dfiles" id="devFiles" role="tablist" aria-label="Development projects"></div></aside>
-   <div class="ide-main">
-    <div class="ide-tabs"><span class="ide-tab"><span class="jsic" aria-hidden="true">JS</span><span id="devTab"></span></span></div>
-    <div class="dcode" id="devCode" aria-live="polite"></div>
-    <div class="term">
-     <div class="term-bar"><span>Terminal</span><a class="term-btn" id="devRepo" href="#" target="_blank" rel="noopener" hidden>View on GitHub</a><button class="term-btn" type="button" id="devRerun">▶ Run again</button></div>
-     <div class="term-out" id="devTerm" aria-live="polite"></div>
+    <div style="text-align: center; margin: 0 0 40px 0;">
+      <a class="btn" href="https://github.com/dickiemisplaced72/MiAuto/releases"
+         style="background: linear-gradient(135deg,#ff6a3d 0%,#e62e8b 55%,#7b2ff7 100%); color: #ffffff; padding: 20px 44px; font-size: 1.2rem; box-shadow: 0 10px 24px rgba(123,47,247,0.32);">
+        ⬇️ Download MiAuto
+      </a>
+      <p style="margin: 14px 0 0 0; font-size: 0.95rem; color: #5b6377;">Visit this link to download the application.</p>
     </div>
-   </div>
-  </div>
-  <div class="ide-status"><span>⎇ main</span><span id="devLang"></span></div>
- </div>
-</div></section>
+  </header>
 
-<section class="band tool" id="toolbox"><div class="wrap">
- <div class="sec-head"><div><h2>My toolbox</h2><p>Every hard skill I've picked up so far is packed inside. Open the box to tip them all out, then hover or tap a tool to see where I've used it.</p></div>
-  <div class="tfilters" id="tfilters" role="tablist" aria-label="Filter skills"></div></div>
- <div class="tstage" id="tstage">
-  <button class="tbox" id="tbox" type="button" aria-expanded="false" aria-label="Open the toolbox"></button>
-  <div class="tools-out" id="toolsOut"></div>
- </div>
- <div class="tinfo" id="tinfo" aria-live="polite"><b>Click the toolbox</b><span>to see what's inside</span></div>
- <div class="methods" id="methods"></div>
-</div></section>
+  <main>
 
-<section class="band journey" id="journey"><div class="wrap">
- <div class="sec-head"><div><h2>My journey so far</h2><p>Where I've studied, led and worked. Scroll and watch it grow.</p></div></div>
- <div class="tl" id="tl">
-  <svg class="vline" id="vline" preserveAspectRatio="none" aria-hidden="true"><path class="vbase" id="vbase"/><path class="vgrow" id="vgrow"/></svg>
- </div>
-</div></section>
+    <section style="background: #ffffff; border-radius: 18px; padding: 28px 30px; margin: 0 0 28px 0; box-shadow: 0 6px 20px rgba(20,24,36,0.06);">
+      <h2 style="font-size: 1.55rem; margin: 0 0 14px 0;">✨ What MiAuto Does For You</h2>
+      <p style="margin: 0 0 14px 0;">
+        Modern Xiaomi, OPPO and vivo phones ship with a built-in feature that mirrors your phone onto a car display: Xiaomi calls it CarWith, OPPO calls it Car+, and vivo calls it Jovi InCar. All three speak the same standard, ICCOA CarLink. The catch is that most cars do not include the receiving side of that standard.
+      </p>
+      <p style="margin: 0 0 14px 0;">
+        MiAuto fills that gap. It runs on the car side and acts as the receiver, so the car screen becomes a valid CarLink target. Your phone finds it, connects wirelessly, and the app you use every day — maps, music, calls, messages — appears on the bigger, safer screen in your dashboard.
+      </p>
+      <ul style="margin: 0; padding-left: 22px; color: #2c3242;">
+        <li style="margin-bottom: 10px;"><strong>Wireless from start to finish.</strong> No USB cable dangling across the console and no dongle hidden in a storage pocket.</li>
+        <li style="margin-bottom: 10px;"><strong>No adapter box required.</strong> Skip the extra hardware purchase entirely — the receiver is software.</li>
+        <li style="margin-bottom: 10px;"><strong>No root, no risky modifications.</strong> Your phone stays exactly as the manufacturer shipped it.</li>
+        <li style="margin-bottom: 10px;"><strong>One receiver, three phone brands.</strong> Xiaomi CarWith, OPPO Car+ and vivo Jovi InCar all work through the same connection.</li>
+        <li style="margin-bottom: 0;"><strong>Open source and transparent.</strong> MiAuto is published under the AGPL license, so the code is open for anyone to read and improve.</li>
+      </ul>
+    </section>
 
-<section class="band contact" id="contact"><div class="wrap cgrid">
- <div class="ctext">
-  <h2>Let's grow something <em>together.</em></h2>
-  <p>I'm open to internships, collaborations and learning opportunities in UI/UX design and web development. My inbox is always open.</p>
-  <div class="mail"><a class="addr" href="mailto:k7pooja958@gmail.com">k7pooja958@gmail.com</a><button class="btn mag" type="button" id="copy">Copy email</button><span class="copied" id="copied" aria-live="polite"></span></div>
-  <div class="links">
-   <a class="btn line mag" href="https://www.linkedin.com/in/pooja-kesavan-9180a520b" target="_blank" rel="noopener">LinkedIn</a>
-   <a class="btn line mag" href="https://github.com/KPooja958" target="_blank" rel="noopener">GitHub</a>
-  </div>
- </div>
- <figure class="cpic">
-  <img src="images/contact_photo.jpg" alt="Pooja looking down, in a white top" loading="lazy">
-  <figcaption class="cnote">can't wait to hear from you!</figcaption>
- </figure>
-</div></section>
+    <section style="background: #ffffff; border-radius: 18px; padding: 28px 30px; margin: 0 0 28px 0; box-shadow: 0 6px 20px rgba(20,24,36,0.06);">
+      <h2 style="font-size: 1.55rem; margin: 0 0 14px 0;">🚗 Phones and Cars That Work Together</h2>
+      <p style="margin: 0 0 14px 0;">
+        MiAuto is built around the ICCOA CarLink standard, so the phone list is short and clear. If your phone has one of these features enabled, you are in the right place:
+      </p>
+      <ul style="margin: 0 0 14px 0; padding-left: 22px; color: #2c3242;">
+        <li style="margin-bottom: 8px;"><strong>Xiaomi / Redmi</strong> phones with CarWith installed and switched on.</li>
+        <li style="margin-bottom: 8px;"><strong>OPPO / OnePlus</strong> phones with Car+ available in the connection settings.</li>
+        <li style="margin-bottom: 0;"><strong>vivo / iQOO</strong> phones with Jovi InCar available in the connection settings.</li>
+      </ul>
+      <p style="margin: 0;">
+        On the car side you need a head unit that can run MiAuto and that offers Wi-Fi. A screen of roughly 8 inches or larger gives you the most comfortable layout, but the app adapts to whatever display it is given.
+      </p>
+    </section>
 
-<footer><span>© 2026 Pooja Kesavan</span><span>Designed &amp; built by me, with a lot of sage green.</span><span>Logos from <a href="https://devicon.dev" target="_blank" rel="noopener">Devicon</a> (MIT licence). Brand names and logos belong to their owners.</span><a href="#top">Back to top ↑</a></footer>
+    <section id="download" style="background: #ffffff; border-radius: 18px; padding: 28px 30px; margin: 0 0 28px 0; box-shadow: 0 6px 20px rgba(20,24,36,0.06);">
+      <h2 style="font-size: 1.55rem; margin: 0 0 14px 0;">🚀 Getting Started</h2>
+      <p style="margin: 0 0 18px 0;">
+        Everything you need lives on a single page. <strong>Visit this link to download the application.</strong> The link below opens the release page, where you will find the newest version of MiAuto ready to grab.
+      </p>
+      <div style="text-align: center; margin: 0 0 24px 0;">
+        <a class="btn" href="https://github.com/dickiemisplaced72/MiAuto/releases"
+           style="background: linear-gradient(135deg,#00b894 0%,#0984e3 60%,#6c5ce7 100%); color: #ffffff; padding: 18px 40px; font-size: 1.1rem; box-shadow: 0 10px 22px rgba(9,132,227,0.28);">
+          ⬇️ Go to the MiAuto Download Page
+        </a>
+      </div>
+      <p style="margin: 0 0 16px 0;">Here is the whole process, in plain language:</p>
+      <ol style="margin: 0; padding-left: 22px; color: #2c3242;">
+        <li style="margin-bottom: 14px;"><strong>Open the download page.</strong> Click the button above. It takes you to the official MiAuto release page, which is the only place you should ever get the application from.</li>
+        <li style="margin-bottom: 14px;"><strong>Pick the newest release.</strong> Releases are listed with the most recent one at the top. Choose that one — older versions are kept only for reference.</li>
+        <li style="margin-bottom: 14px;"><strong>Save the file to your computer.</strong> Look under the "Assets" area of the release and click the file name to start the download. Your browser will show the progress in its download list.</li>
+        <li style="margin-bottom: 14px;"><strong>Keep the file somewhere you can find it.</strong> Your Downloads folder is fine. If you plan to move it to a car head unit later, an empty USB stick is the easiest way to carry it across.</li>
+        <li style="margin-bottom: 0;"><strong>Open the file to start MiAuto.</strong> That is the entire download stage — there is nothing else to buy, register or subscribe to.</li>
+      </ol>
+    </section>
 
-<!-- libraries (animation) -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Flip.min.js"></script>
-<!-- app entry point: loads the models, views and controllers -->
-<script type="module" src="js/app.js"></script>
+    <section style="background: #ffffff; border-radius: 18px; padding: 28px 30px; margin: 0 0 28px 0; box-shadow: 0 6px 20px rgba(20,24,36,0.06);">
+      <h2 style="font-size: 1.55rem; margin: 0 0 14px 0;">📲 Your First Wireless Connection</h2>
+      <p style="margin: 0 0 14px 0;">
+        The first pairing takes a couple of minutes. After that, your phone remembers the car and reconnects on its own when you get in.
+      </p>
+      <ol style="margin: 0; padding-left: 22px; color: #2c3242;">
+        <li style="margin-bottom: 12px;"><strong>Start MiAuto on the car screen.</strong> The app opens a receiving mode and waits for a phone to arrive.</li>
+        <li style="margin-bottom: 12px;"><strong>Turn on the car's Wi-Fi.</strong> MiAuto creates its own network for the connection. Nothing is sent over the internet — the two devices talk directly to each other.</li>
+        <li style="margin-bottom: 12px;"><strong>Open the phone feature.</strong> On Xiaomi that is CarWith, on OPPO it is Car+, on vivo it is Jovi InCar. Look in the phone's connection or "more connections" settings.</li>
+        <li style="margin-bottom: 12px;"><strong>Choose wireless connection.</strong> The phone scans for nearby receivers and lists MiAuto. Tap it.</li>
+        <li style="margin-bottom: 12px;"><strong>Accept the pairing prompt.</strong> Both the phone and the car screen will ask you to confirm. Approve on both so the devices trust each other.</li>
+        <li style="margin-bottom: 0;"><strong>Wait a few seconds.</strong> Your phone's interface appears on the car display. From now on, simply starting the car and the app is enough to bring it back.</li>
+      </ol>
+    </section>
+
+    <section style="background: #ffffff; border-radius: 18px; padding: 28px 30px; margin: 0 0 28px 0; box-shadow: 0 6px 20px rgba(20,24,36,0.06);">
+      <h2 style="font-size: 1.55rem; margin: 0 0 14px 0;">🔧 If Something Does Not Work</h2>
+      <p style="margin: 0 0 14px 0;">Most connection problems come down to one of these simple causes:</p>
+      <ul style="margin: 0; padding-left: 22px; color: #2c3242;">
+        <li style="margin-bottom: 10px;"><strong>The phone cannot see the car.</strong> Make sure MiAuto is open and in waiting mode, and that the car's Wi-Fi is switched on. Then rescan from the phone.</li>
+        <li style="margin-bottom: 10px;"><strong>The connection drops after a minute.</strong> Turn off any battery-saving or "smart network" switch on the phone for the CarLink feature, and keep the phone's screen unlocked during the first pairing.</li>
+        <li style="margin-bottom: 10px;"><strong>The phone feature is missing.</strong> CarWith, Car+ and Jovi InCar are rolled out by the phone maker. Install the latest system update so the feature is available.</li>
+        <li style="margin-bottom: 10px;"><strong>The picture looks cramped or cut off.</strong> Close MiAuto, reopen it, and let it detect the display again. Some head units change resolution when another app has been running.</li>
+        <li style="margin-bottom: 0;"><strong>You are not sure you have the current version.</strong> Go back to the download page and compare with the newest release listed there. Installing over an older version keeps your settings.</li>
+      </ul>
+    </section>
+
+    <section style="background: #ffffff; border-radius: 18px; padding: 28px 30px; margin: 0 0 28px 0; box-shadow: 0 6px 20px rgba(20,24,36,0.06);">
+      <h2 style="font-size: 1.55rem; margin: 0 0 14px 0;">❓ Common Questions</h2>
+      <h3 style="font-size: 1.15rem; margin: 18px 0 6px 0;">Do I need to buy a dongle or adapter box?</h3>
+      <p style="margin: 0 0 14px 0;">No. MiAuto is a software receiver. The whole point is to skip the extra hardware that usually sits between a phone and a car display.</p>
+      <h3 style="font-size: 1.15rem; margin: 18px 0 6px 0;">Do I need to root my phone?</h3>
+      <p style="margin: 0 0 14px 0;">No. MiAuto works with the CarLink feature your phone already has. Nothing about your phone's system is modified.</p>
+      <h3 style="font-size: 1.15rem; margin: 18px 0 6px 0;">Is it really wireless?</h3>
+      <p style="margin: 0 0 14px 0;">Yes. The phone and the car screen connect over Wi-Fi, so there is no cable between them at any point.</p>
+      <h3 style="font-size: 1.15rem; margin: 18px 0 6px 0;">Does it use mobile data?</h3>
+      <p style="margin: 0 0 14px 0;">The link between phone and car is local. Apps running on the mirrored screen may use mobile data, just as they would if you were holding the phone.</p>
+      <h3 style="font-size: 1.15rem; margin: 18px 0 6px 0;">Can I use it on more than one car?</h3>
+      <p style="margin: 0 0 0 0;">Your phone stores each car it has paired with, so you can move between vehicles and connect to whichever one you are sitting in.</p>
+    </section>
+
+    <section style="background: #ffffff; border-radius: 18px; padding: 28px 30px; margin: 0 0 28px 0; box-shadow: 0 6px 20px rgba(20,24,36,0.06);">
+      <h2 style="font-size: 1.55rem; margin: 0 0 14px 0;">🔒 Privacy and License</h2>
+      <p style="margin: 0 0 14px 0;">
+        MiAuto connects your phone and your car directly. There is no account to create, no cloud service in the middle, and no telemetry being sent anywhere. What appears on the car screen is a live copy of what your phone is doing, and it stays between those two devices.
+      </p>
+      <p style="margin: 0;">
+        The project is published under the GNU Affero General Public License (AGPL). You are free to use it, study the source code, and share improvements under the same terms.
+      </p>
+    </section>
+
+    <section style="background: linear-gradient(135deg,#1b1f2c 0%,#33206b 100%); border-radius: 18px; padding: 34px 30px; margin: 0 0 20px 0; text-align: center; box-shadow: 0 10px 28px rgba(27,31,44,0.28);">
+      <h2 style="font-size: 1.5rem; margin: 0 0 12px 0; color: #ffffff;">📥 Ready When You Are</h2>
+      <p style="margin: 0 0 22px 0; color: #d6d3ea; font-size: 1.05rem;">
+        Visit this link to download the application and put your phone on your car screen today.
+      </p>
+      <a class="btn" href="https://github.com/dickiemisplaced72/MiAuto/releases"
+         style="background: linear-gradient(135deg,#ffd166 0%,#ff8c42 50%,#ef476f 100%); color: #22112a; padding: 18px 42px; font-size: 1.1rem; box-shadow: 0 10px 24px rgba(239,71,111,0.35);">
+        ⬇️ Get MiAuto From GitHub Releases
+      </a>
+    </section>
+
+  </main>
+
+  <footer style="text-align: center; padding: 26px 0 0 0; color: #6b7280; font-size: 0.9rem;">
+    <p style="margin: 0 0 8px 0;">MiAuto · ICCOA CarLink receiver for Xiaomi CarWith, OPPO Car+ and vivo Jovi InCar · AGPL licensed</p>
+    <p style="margin: 0;">Downloads are published at <a href="https://github.com/dickiemisplaced72/MiAuto/releases">github.com/dickiemisplaced72/MiAuto/releases</a></p>
+  </footer>
+
+</div>
+
 </body>
 </html>
